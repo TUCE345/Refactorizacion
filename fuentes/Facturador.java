@@ -23,7 +23,7 @@ public class Facturador {
     }
     
     public static void main(String[] args) {
-        // Datos iniciales ahora p a
+        // Datos iniciales ahora p a g
         List<Concierto> catalogo = Arrays.asList(
             new Concierto("Tributo Robe", "heavy"),
             new Concierto("Homenaje Queen", "rock"),
