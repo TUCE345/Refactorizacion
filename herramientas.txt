@@ -1,0 +1,5 @@
+--- HERRAMIENTAS PARA COMPILAR Y EJECUTAR PROGRAMAS ---
+
+H:\Users\daw1\Desktop\Facturador\test>javac -encoding UTF-8 -d "compilados" -cp "..\compilados;lib\junit-platform-console-standalone-1.9.2.jar" facturadorTest.java
+
+H:\Users\daw1\Desktop\Facturador\test>java -jar "lib\junit-platform-console-standalone-1.9.2.jar" -cp "..\compilados;compilados" --scan-classpath
